@@ -1,0 +1,12 @@
+name: Meu Primeiro Workflow
+
+on: 
+  push:    # O workflow roda sempre que houver um push
+
+jobs:
+  teste-simples:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Exibir mensagem
+        run: echo "Olá, este é meu primeiro GitHub Action!"
